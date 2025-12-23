@@ -1,0 +1,1 @@
+To create an extension pack for **AudioSpell**, first create a **JSON** file in the same directory as the **AudioSpell** executable and name it "spellings_ext.json". All the content should be in one **JSON** object. The format is: `"word":"sentence"`.
