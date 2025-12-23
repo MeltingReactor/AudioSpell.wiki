@@ -1,0 +1,1 @@
+To override the default spellings, create a spellings pack (see Creating a spellings extension pack) and name it `spellings.json`. This will override the default spellings as long as it is placed next to the **AudioSpell** executable.
